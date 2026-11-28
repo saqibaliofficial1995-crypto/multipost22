@@ -74,6 +74,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-11-28T13:28:49.807230+00:00"
+    },
+    "1HuZ7tVae8txOhfnNqczmbGZ_WCe6MSzJ": {
+      "name": "2026-11-17-mango-yogurt-bites-18s.mp4",
+      "yt_id": "uyz7yVK4i-Y",
+      "yt_url": "https://youtu.be/uyz7yVK4i-Y",
+      "title": "You won't believe this mango hack! #Shorts",
+      "topic": "Mango dessert recipe",
+      "tags_count": 13,
+      "hashtags": [
+        "#shorts",
+        "#food",
+        "#mangorecipe"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-11-28T22:34:43.291115+00:00"
     }
   },
   "history": [
@@ -116,6 +131,14 @@
       "topic": "Matcha yogurt mousse",
       "drive_removal": "unlinked",
       "timestamp": "2026-11-28T13:28:49.807230+00:00"
+    },
+    {
+      "drive_id": "1HuZ7tVae8txOhfnNqczmbGZ_WCe6MSzJ",
+      "yt_id": "uyz7yVK4i-Y",
+      "title": "You won't believe this mango hack! #Shorts",
+      "topic": "Mango dessert recipe",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-11-28T22:34:43.291115+00:00"
     }
   ]
 }
