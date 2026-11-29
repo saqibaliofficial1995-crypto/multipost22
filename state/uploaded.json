@@ -104,6 +104,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-11-29T13:42:59.666478+00:00"
+    },
+    "1PNDBdlvjkDix9OMFk7FAQT7CeZsrpcdr": {
+      "name": "2026-11-17-chocolate-peanut-butter-yogurt-bark-18s.mp4",
+      "yt_id": "aXoNAg9Cl0k",
+      "yt_url": "https://youtu.be/aXoNAg9Cl0k",
+      "title": "The ultimate chocolate peanut butter hack! #Shorts",
+      "topic": "chocolate peanut butter bark",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#chocolate",
+        "#foodhacks"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-11-29T22:49:59.325268+00:00"
     }
   },
   "history": [
@@ -162,6 +177,14 @@
       "topic": "No-bake cheesecake recipe",
       "drive_removal": "unlinked",
       "timestamp": "2026-11-29T13:42:59.666478+00:00"
+    },
+    {
+      "drive_id": "1PNDBdlvjkDix9OMFk7FAQT7CeZsrpcdr",
+      "yt_id": "aXoNAg9Cl0k",
+      "title": "The ultimate chocolate peanut butter hack! #Shorts",
+      "topic": "chocolate peanut butter bark",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-11-29T22:49:59.325268+00:00"
     }
   ]
 }
