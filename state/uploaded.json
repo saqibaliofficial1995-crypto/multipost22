@@ -119,6 +119,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-11-29T22:49:59.325268+00:00"
+    },
+    "1kPAQp5ML-rDw_rAVf3h6vzEAyPOJvHdk": {
+      "name": "2026-11-17-banana-oat-pancake-bites-19s.mp4",
+      "yt_id": "fAoCcewPl98",
+      "yt_url": "https://youtu.be/fAoCcewPl98",
+      "title": "Only 3 ingredients for these fluffy bites! #Shorts",
+      "topic": "banana oat pancakes",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#cooking",
+        "#recipe"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-11-30T16:04:18.826137+00:00"
     }
   },
   "history": [
@@ -185,6 +200,14 @@
       "topic": "chocolate peanut butter bark",
       "drive_removal": "unlinked",
       "timestamp": "2026-11-29T22:49:59.325268+00:00"
+    },
+    {
+      "drive_id": "1kPAQp5ML-rDw_rAVf3h6vzEAyPOJvHdk",
+      "yt_id": "fAoCcewPl98",
+      "title": "Only 3 ingredients for these fluffy bites! #Shorts",
+      "topic": "banana oat pancakes",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-11-30T16:04:18.826137+00:00"
     }
   ]
 }
