@@ -134,6 +134,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-11-30T16:04:18.826137+00:00"
+    },
+    "11mFkdEja6BMeMD5EdntsETZ5a_Xdpqmb": {
+      "name": "2026-11-17-blueberry-yogurt-bark-16s.mp4",
+      "yt_id": "xkP_gPKdj9I",
+      "yt_url": "https://youtu.be/xkP_gPKdj9I",
+      "title": "The secret blueberry yogurt hack you need to see #Shorts",
+      "topic": "Blueberry yogurt bars",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#foodie",
+        "#recipe"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-01T07:12:35.367073+00:00"
     }
   },
   "history": [
@@ -208,6 +223,14 @@
       "topic": "banana oat pancakes",
       "drive_removal": "unlinked",
       "timestamp": "2026-11-30T16:04:18.826137+00:00"
+    },
+    {
+      "drive_id": "11mFkdEja6BMeMD5EdntsETZ5a_Xdpqmb",
+      "yt_id": "xkP_gPKdj9I",
+      "title": "The secret blueberry yogurt hack you need to see #Shorts",
+      "topic": "Blueberry yogurt bars",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-01T07:12:35.367073+00:00"
     }
   ]
 }
