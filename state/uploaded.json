@@ -179,6 +179,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-03T12:50:32.738575+00:00"
+    },
+    "1232qkV0OelnH86OO57j3yUzWJtDz4vb1": {
+      "name": "2026-11-18-apple-cinnamon-yogurt-cups-19s.mp4",
+      "yt_id": "PpXt0a5Ve2Y",
+      "yt_url": "https://youtu.be/PpXt0a5Ve2Y",
+      "title": "The 3-ingredient apple cup hack you need to try #Shorts",
+      "topic": "Apple yogurt cups",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#foodhacks",
+        "#easyrecipes"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-04T08:59:48.571701+00:00"
     }
   },
   "history": [
@@ -277,6 +292,14 @@
       "topic": "Frozen yogurt bites",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-03T12:50:32.738575+00:00"
+    },
+    {
+      "drive_id": "1232qkV0OelnH86OO57j3yUzWJtDz4vb1",
+      "yt_id": "PpXt0a5Ve2Y",
+      "title": "The 3-ingredient apple cup hack you need to try #Shorts",
+      "topic": "Apple yogurt cups",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-04T08:59:48.571701+00:00"
     }
   ]
 }
