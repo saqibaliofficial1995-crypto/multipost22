@@ -284,6 +284,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-07T16:03:24.406194+00:00"
+    },
+    "1qVg0nP2giIltml6BROeclXcttMqbHEUX": {
+      "name": "2026-11-18-chocolate-hazelnut-yogurt-cups-20s.mp4",
+      "yt_id": "TALxdHESLzU",
+      "yt_url": "https://youtu.be/TALxdHESLzU",
+      "title": "The 3-ingredient chocolate hack you need to try #Shorts",
+      "topic": "chocolate dessert recipe",
+      "tags_count": 13,
+      "hashtags": [
+        "#shorts",
+        "#chocolate",
+        "#recipe"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-08T05:21:00.816695+00:00"
     }
   },
   "history": [
@@ -438,6 +453,14 @@
       "topic": "Kiwi yogurt bites",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-07T16:03:24.406194+00:00"
+    },
+    {
+      "drive_id": "1qVg0nP2giIltml6BROeclXcttMqbHEUX",
+      "yt_id": "TALxdHESLzU",
+      "title": "The 3-ingredient chocolate hack you need to try #Shorts",
+      "topic": "chocolate dessert recipe",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-08T05:21:00.816695+00:00"
     }
   ]
 }
