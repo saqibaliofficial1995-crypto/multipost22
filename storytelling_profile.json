@@ -14,5 +14,30 @@
   "watermark": "@theproteinspoon",
   "original_audio_volume": 0.16,
   "voiceover_volume": 1.28,
-  "style": "Read aloud in a fresh, energetic, wellness-creator woman's voice with snappy Shorts rhythm:"
+  "style": "Read aloud in a fresh, energetic, wellness-creator woman's voice with snappy Shorts rhythm:",
+  "visual": {
+    "style_label": "Fitness Single-Punch \u2022 FreeSans Fresh Lime (Mid)",
+    "caption_mode": "single_punch",
+    "font_name": "FreeSans",
+    "font_size": 72,
+    "primary_color": "&H00FFFFFF&",
+    "highlight_color": "&H0032FF96&",
+    "outline_color": "&H00000000&",
+    "bold": true,
+    "italic": false,
+    "border_style": 1,
+    "outline": 7,
+    "shadow": 2,
+    "alignment": 2,
+    "margin_v": 580,
+    "margin_lr": 85,
+    "text_case": "upper",
+    "words_per_chunk": 2,
+    "max_chars": 15,
+    "watermark": "The Protein Spoon",
+    "wm_align": 7,
+    "wm_margin_v": 125,
+    "wm_margin_lr": 50,
+    "wm_size": 27
+  }
 }
