@@ -1,0 +1,18 @@
+{
+  "enabled": true,
+  "channel_num": 22,
+  "name": "The Protein Spoon",
+  "niche": "Healthy Protein Snacks",
+  "voice": "Laomedeia",
+  "gender": "Female",
+  "pitch": 1.02,
+  "tempo": 1.06,
+  "studio_eq": true,
+  "color": "&H0032FF96&",
+  "color_name": "Fresh Lime",
+  "font_size": 60,
+  "watermark": "@theproteinspoon",
+  "original_audio_volume": 0.16,
+  "voiceover_volume": 1.28,
+  "style": "Read aloud in a fresh, energetic, wellness-creator woman's voice with snappy Shorts rhythm:"
+}
