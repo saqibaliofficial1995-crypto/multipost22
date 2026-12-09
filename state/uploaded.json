@@ -314,6 +314,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-08T22:02:30.382662+00:00"
+    },
+    "1PzAvKXj54KaC9TDVtPTWrCwMcCSUp8ka": {
+      "name": "2026-11-19-blackberry-yogurt-bark-18s.mp4",
+      "yt_id": "zVnztFEaYaI",
+      "yt_url": "https://youtu.be/zVnztFEaYaI",
+      "title": "The 3-ingredient berry bark hack you need to try #Shorts",
+      "topic": "berry bark recipe",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#foodie",
+        "#healthyrecipe"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-09T18:19:01.468415+00:00"
     }
   },
   "history": [
@@ -484,6 +499,14 @@
       "topic": "orange yogurt mousse",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-08T22:02:30.382662+00:00"
+    },
+    {
+      "drive_id": "1PzAvKXj54KaC9TDVtPTWrCwMcCSUp8ka",
+      "yt_id": "zVnztFEaYaI",
+      "title": "The 3-ingredient berry bark hack you need to try #Shorts",
+      "topic": "berry bark recipe",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-09T18:19:01.468415+00:00"
     }
   ]
 }
