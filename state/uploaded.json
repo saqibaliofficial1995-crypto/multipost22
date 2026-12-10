@@ -329,6 +329,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-09T18:19:01.468415+00:00"
+    },
+    "1pvYtM1CoqMODQHSBS-hYFBveWgm_bLTb": {
+      "name": "2026-11-19-vanilla-yogurt-panna-cotta-18s.mp4",
+      "yt_id": "SkIrHGJrfYc",
+      "yt_url": "https://youtu.be/SkIrHGJrfYc",
+      "title": "The 3-ingredient dessert hack you need to see #Shorts",
+      "topic": "No-bake dessert recipe",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#cooking",
+        "#dessert"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-10T20:03:17.465661+00:00"
     }
   },
   "history": [
@@ -507,6 +522,14 @@
       "topic": "berry bark recipe",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-09T18:19:01.468415+00:00"
+    },
+    {
+      "drive_id": "1pvYtM1CoqMODQHSBS-hYFBveWgm_bLTb",
+      "yt_id": "SkIrHGJrfYc",
+      "title": "The 3-ingredient dessert hack you need to see #Shorts",
+      "topic": "No-bake dessert recipe",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-10T20:03:17.465661+00:00"
     }
   ]
 }
