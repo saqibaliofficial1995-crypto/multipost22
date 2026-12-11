@@ -344,6 +344,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-10T20:03:17.465661+00:00"
+    },
+    "1qa3eVmJfDl-AHKV95Ak2jYR72_R8kYEj": {
+      "name": "2026-11-19-cherry-chocolate-yogurt-bites-19s.mp4",
+      "yt_id": "JfoLh8KU5mk",
+      "yt_url": "https://youtu.be/JfoLh8KU5mk",
+      "title": "The 3-ingredient chocolate hack you need to try #Shorts",
+      "topic": "chocolate dessert recipe",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#foodhack",
+        "#chocolate"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-11T21:18:15.541736+00:00"
     }
   },
   "history": [
@@ -530,6 +545,14 @@
       "topic": "No-bake dessert recipe",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-10T20:03:17.465661+00:00"
+    },
+    {
+      "drive_id": "1qa3eVmJfDl-AHKV95Ak2jYR72_R8kYEj",
+      "yt_id": "JfoLh8KU5mk",
+      "title": "The 3-ingredient chocolate hack you need to try #Shorts",
+      "topic": "chocolate dessert recipe",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-11T21:18:15.541736+00:00"
     }
   ]
 }
