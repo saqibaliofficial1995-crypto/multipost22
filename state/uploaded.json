@@ -374,6 +374,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-12T19:59:36.593787+00:00"
+    },
+    "1BHy6efCilkmHAgh78mzQLD3mGER0l6do": {
+      "name": "2026-11-19-pumpkin-spice-yogurt-mousse-19s.mp4",
+      "yt_id": "uhEsGN1w9YU",
+      "yt_url": "https://youtu.be/uhEsGN1w9YU",
+      "title": "The 3-ingredient dessert that tastes like magic #Shorts",
+      "topic": "Pumpkin mousse recipe",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#foodhacks",
+        "#pumpkinseason"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-13T19:26:52.035876+00:00"
     }
   },
   "history": [
@@ -576,6 +591,14 @@
       "topic": "Popsicle Recipe",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-12T19:59:36.593787+00:00"
+    },
+    {
+      "drive_id": "1BHy6efCilkmHAgh78mzQLD3mGER0l6do",
+      "yt_id": "uhEsGN1w9YU",
+      "title": "The 3-ingredient dessert that tastes like magic #Shorts",
+      "topic": "Pumpkin mousse recipe",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-13T19:26:52.035876+00:00"
     }
   ]
 }
