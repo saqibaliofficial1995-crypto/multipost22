@@ -434,6 +434,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-16T15:36:02.084147+00:00"
+    },
+    "12_LVpg1F7r1ppasRucTBSypcTKqQz4mO": {
+      "name": "2026-11-19-mango-coconut-chia-pudding-19s.mp4",
+      "yt_id": "hpfVGg98KZA",
+      "yt_url": "https://youtu.be/hpfVGg98KZA",
+      "title": "The 3-ingredient dessert that tastes like pure mango #Shorts",
+      "topic": "Mango chia pudding",
+      "tags_count": 13,
+      "hashtags": [
+        "#shorts",
+        "#mangochiapudding",
+        "#healthyrecipes"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-16T23:12:43.518139+00:00"
     }
   },
   "history": [
@@ -668,6 +683,14 @@
       "topic": "fig yogurt dessert",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-16T15:36:02.084147+00:00"
+    },
+    {
+      "drive_id": "12_LVpg1F7r1ppasRucTBSypcTKqQz4mO",
+      "yt_id": "hpfVGg98KZA",
+      "title": "The 3-ingredient dessert that tastes like pure mango #Shorts",
+      "topic": "Mango chia pudding",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-16T23:12:43.518139+00:00"
     }
   ]
 }
