@@ -419,6 +419,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-16T00:40:30.522847+00:00"
+    },
+    "1v6o2HfUE1yPgbbb7VmbtHMaKq_OfQLyh": {
+      "name": "2026-11-19-fig-honey-yogurt-bites-19s.mp4",
+      "yt_id": "Cmmdye2HDHM",
+      "yt_url": "https://youtu.be/Cmmdye2HDHM",
+      "title": "The 3-ingredient dessert that tastes like magic #Shorts",
+      "topic": "fig yogurt dessert",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#food",
+        "#recipe"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-16T15:36:02.084147+00:00"
     }
   },
   "history": [
@@ -645,6 +660,14 @@
       "topic": "Blueberry Yogurt Parfait",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-16T00:40:30.522847+00:00"
+    },
+    {
+      "drive_id": "1v6o2HfUE1yPgbbb7VmbtHMaKq_OfQLyh",
+      "yt_id": "Cmmdye2HDHM",
+      "title": "The 3-ingredient dessert that tastes like magic #Shorts",
+      "topic": "fig yogurt dessert",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-16T15:36:02.084147+00:00"
     }
   ]
 }
