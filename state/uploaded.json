@@ -404,6 +404,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-14T21:28:19.982505+00:00"
+    },
+    "1CTdNeL6y0ycRIsehqd20RY1Cg2uzT7VK": {
+      "name": "2026-11-19-blueberry-lemon-yogurt-parfait-18s.mp4",
+      "yt_id": "tSHd1jzqCk8",
+      "yt_url": "https://youtu.be/tSHd1jzqCk8",
+      "title": "The 3-ingredient dessert that looks impossible #Shorts",
+      "topic": "Blueberry Yogurt Parfait",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#foodie",
+        "#recipe"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-16T00:40:30.522847+00:00"
     }
   },
   "history": [
@@ -622,6 +637,14 @@
       "topic": "yogurt dessert",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-14T21:28:19.982505+00:00"
+    },
+    {
+      "drive_id": "1CTdNeL6y0ycRIsehqd20RY1Cg2uzT7VK",
+      "yt_id": "tSHd1jzqCk8",
+      "title": "The 3-ingredient dessert that looks impossible #Shorts",
+      "topic": "Blueberry Yogurt Parfait",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-16T00:40:30.522847+00:00"
     }
   ]
 }
