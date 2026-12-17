@@ -464,6 +464,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-17T11:13:57.872162+00:00"
+    },
+    "1J0gp1GArtYw3W40g1R0AjHLIcx854yg1": {
+      "name": "2026-11-20-chocolate-orange-yogurt-bark-19s.mp4",
+      "yt_id": "7ixo_V470Hg",
+      "yt_url": "https://youtu.be/7ixo_V470Hg",
+      "title": "The secret ingredient for the best bark ever! #Shorts",
+      "topic": "chocolate bark recipe",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#chocolatebark",
+        "#easyrecipe"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-17T20:43:55.391209+00:00"
     }
   },
   "history": [
@@ -714,6 +729,14 @@
       "topic": "Yogurt dessert recipe",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-17T11:13:57.872162+00:00"
+    },
+    {
+      "drive_id": "1J0gp1GArtYw3W40g1R0AjHLIcx854yg1",
+      "yt_id": "7ixo_V470Hg",
+      "title": "The secret ingredient for the best bark ever! #Shorts",
+      "topic": "chocolate bark recipe",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-17T20:43:55.391209+00:00"
     }
   ]
 }
