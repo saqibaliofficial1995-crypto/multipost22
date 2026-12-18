@@ -479,6 +479,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-17T20:43:55.391209+00:00"
+    },
+    "10bOuUn-bw6E3porrxWC23jUF6Fn0BcSh": {
+      "name": "2026-11-20-raspberry-white-chocolate-yogurt-cups-20s.mp4",
+      "yt_id": "I4CXUdfsue0",
+      "yt_url": "https://youtu.be/I4CXUdfsue0",
+      "title": "The 3-ingredient dessert that looks impossible #Shorts",
+      "topic": "easy dessert recipe",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#foodhacks",
+        "#easyrecipes"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-18T10:45:12.732370+00:00"
     }
   },
   "history": [
@@ -737,6 +752,14 @@
       "topic": "chocolate bark recipe",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-17T20:43:55.391209+00:00"
+    },
+    {
+      "drive_id": "10bOuUn-bw6E3porrxWC23jUF6Fn0BcSh",
+      "yt_id": "I4CXUdfsue0",
+      "title": "The 3-ingredient dessert that looks impossible #Shorts",
+      "topic": "easy dessert recipe",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-18T10:45:12.732370+00:00"
     }
   ]
 }
