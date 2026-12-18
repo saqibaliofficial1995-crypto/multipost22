@@ -494,6 +494,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-18T10:45:12.732370+00:00"
+    },
+    "1XI3lF-KNJvh5lXiu15D4QqABHIBLXYcI": {
+      "name": "2026-11-20-passion-fruit-yogurt-mousse-20s.mp4",
+      "yt_id": "T2kKJWYBd1E",
+      "yt_url": "https://youtu.be/T2kKJWYBd1E",
+      "title": "The 3-ingredient dessert that tastes like a dream #Shorts",
+      "topic": "Passion fruit mousse",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#food",
+        "#recipe"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-18T20:45:10.305414+00:00"
     }
   },
   "history": [
@@ -760,6 +775,14 @@
       "topic": "easy dessert recipe",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-18T10:45:12.732370+00:00"
+    },
+    {
+      "drive_id": "1XI3lF-KNJvh5lXiu15D4QqABHIBLXYcI",
+      "yt_id": "T2kKJWYBd1E",
+      "title": "The 3-ingredient dessert that tastes like a dream #Shorts",
+      "topic": "Passion fruit mousse",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-18T20:45:10.305414+00:00"
     }
   ]
 }
