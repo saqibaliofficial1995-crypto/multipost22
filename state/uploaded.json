@@ -539,6 +539,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-19T15:35:16.130773+00:00"
+    },
+    "1ytSxsap5R9TtNOoLBXk0Nbc33gZTun0y": {
+      "name": "2026-11-20-chocolate-mint-yogurt-mousse-19s.mp4",
+      "yt_id": "Ys5yGcjrhk4",
+      "yt_url": "https://youtu.be/Ys5yGcjrhk4",
+      "title": "The 3-ingredient chocolate mousse hack #Shorts",
+      "topic": "chocolate mousse recipe",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#foodhacks",
+        "#chocolatemousse"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-19T19:56:30.296754+00:00"
     }
   },
   "history": [
@@ -829,6 +844,14 @@
       "topic": "yogurt dessert",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-19T15:35:16.130773+00:00"
+    },
+    {
+      "drive_id": "1ytSxsap5R9TtNOoLBXk0Nbc33gZTun0y",
+      "yt_id": "Ys5yGcjrhk4",
+      "title": "The 3-ingredient chocolate mousse hack #Shorts",
+      "topic": "chocolate mousse recipe",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-19T19:56:30.296754+00:00"
     }
   ]
 }
