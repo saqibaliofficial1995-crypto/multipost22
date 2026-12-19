@@ -524,6 +524,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-19T10:16:33.338942+00:00"
+    },
+    "1YiRqj4WBop4XyXcYXN62BZg0zO4DRJrr": {
+      "name": "2026-11-20-peach-melba-yogurt-cups-18s.mp4",
+      "yt_id": "bTpOGXwJ1uI",
+      "yt_url": "https://youtu.be/bTpOGXwJ1uI",
+      "title": "The 3-ingredient dessert that looks impossible #Shorts",
+      "topic": "yogurt dessert",
+      "tags_count": 13,
+      "hashtags": [
+        "#shorts",
+        "#food",
+        "#recipe"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-19T15:35:16.130773+00:00"
     }
   },
   "history": [
@@ -806,6 +821,14 @@
       "topic": "Yogurt Bark Recipe",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-19T10:16:33.338942+00:00"
+    },
+    {
+      "drive_id": "1YiRqj4WBop4XyXcYXN62BZg0zO4DRJrr",
+      "yt_id": "bTpOGXwJ1uI",
+      "title": "The 3-ingredient dessert that looks impossible #Shorts",
+      "topic": "yogurt dessert",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-19T15:35:16.130773+00:00"
     }
   ]
 }
