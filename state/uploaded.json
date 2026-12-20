@@ -569,6 +569,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-20T10:21:46.154316+00:00"
+    },
+    "15rOqzRFt4aEz3sJOjP6Y0tDVbnGaDUTw": {
+      "name": "2026-11-20-dragon-fruit-yogurt-bites-19s.mp4",
+      "yt_id": "ai7W87o93m0",
+      "yt_url": "https://youtu.be/ai7W87o93m0",
+      "title": "The prettiest frozen treat you can make at home #Shorts",
+      "topic": "Frozen yogurt recipe",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#healthyrecipes",
+        "#dragonfruit"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-20T15:47:29.453985+00:00"
     }
   },
   "history": [
@@ -875,6 +890,14 @@
       "topic": "banana yogurt dessert",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-20T10:21:46.154316+00:00"
+    },
+    {
+      "drive_id": "15rOqzRFt4aEz3sJOjP6Y0tDVbnGaDUTw",
+      "yt_id": "ai7W87o93m0",
+      "title": "The prettiest frozen treat you can make at home #Shorts",
+      "topic": "Frozen yogurt recipe",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-20T15:47:29.453985+00:00"
     }
   ]
 }
