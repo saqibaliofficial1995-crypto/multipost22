@@ -584,6 +584,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-20T15:47:29.453985+00:00"
+    },
+    "12OwY2TG09UICApVWAU3lrHAP9INZYGQh": {
+      "name": "2026-11-20-honey-almond-yogurt-bark-19s.mp4",
+      "yt_id": "Ev9b1oFDx_c",
+      "yt_url": "https://youtu.be/Ev9b1oFDx_c",
+      "title": "The 3-ingredient snack that tastes like magic #Shorts",
+      "topic": "Yogurt Bark Recipe",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#yogurtbark",
+        "#easyrecipe"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-20T20:16:04.415963+00:00"
     }
   },
   "history": [
@@ -898,6 +913,14 @@
       "topic": "Frozen yogurt recipe",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-20T15:47:29.453985+00:00"
+    },
+    {
+      "drive_id": "12OwY2TG09UICApVWAU3lrHAP9INZYGQh",
+      "yt_id": "Ev9b1oFDx_c",
+      "title": "The 3-ingredient snack that tastes like magic #Shorts",
+      "topic": "Yogurt Bark Recipe",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-20T20:16:04.415963+00:00"
     }
   ]
 }
