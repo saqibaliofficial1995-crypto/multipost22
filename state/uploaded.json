@@ -614,6 +614,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-21T12:14:20.729644+00:00"
+    },
+    "1Vzn9duTBJ-ADNVx8bo7cu0zfpe46Es3y": {
+      "name": "2026-11-21-papaya-yogurt-mousse-20s.mp4",
+      "yt_id": "IP8yH-ty3OY",
+      "yt_url": "https://youtu.be/IP8yH-ty3OY",
+      "title": "You won't believe this 3-ingredient dessert! #Shorts",
+      "topic": "Papaya yogurt mousse",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#papayamousse",
+        "#nobakedessert"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-21T23:13:47.529621+00:00"
     }
   },
   "history": [
@@ -944,6 +959,14 @@
       "topic": "Pomegranate yogurt bark",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-21T12:14:20.729644+00:00"
+    },
+    {
+      "drive_id": "1Vzn9duTBJ-ADNVx8bo7cu0zfpe46Es3y",
+      "yt_id": "IP8yH-ty3OY",
+      "title": "You won't believe this 3-ingredient dessert! #Shorts",
+      "topic": "Papaya yogurt mousse",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-21T23:13:47.529621+00:00"
     }
   ]
 }
