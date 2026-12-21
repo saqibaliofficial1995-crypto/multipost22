@@ -599,6 +599,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-20T20:16:04.415963+00:00"
+    },
+    "136RdMWQCtnktetRXVF8HLIjcgSpqlRj3": {
+      "name": "2026-11-21-pomegranate-yogurt-bark-20s.mp4",
+      "yt_id": "lC7VFgReeRw",
+      "yt_url": "https://youtu.be/lC7VFgReeRw",
+      "title": "The 3-ingredient dessert that looks like candy! #Shorts",
+      "topic": "Pomegranate yogurt bark",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#pomegranate",
+        "#easyrecipe"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-21T12:14:20.729644+00:00"
     }
   },
   "history": [
@@ -921,6 +936,14 @@
       "topic": "Yogurt Bark Recipe",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-20T20:16:04.415963+00:00"
+    },
+    {
+      "drive_id": "136RdMWQCtnktetRXVF8HLIjcgSpqlRj3",
+      "yt_id": "lC7VFgReeRw",
+      "title": "The 3-ingredient dessert that looks like candy! #Shorts",
+      "topic": "Pomegranate yogurt bark",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-21T12:14:20.729644+00:00"
     }
   ]
 }
