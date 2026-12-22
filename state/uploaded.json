@@ -629,6 +629,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-21T23:13:47.529621+00:00"
+    },
+    "1l6nKjPrIItirHAqFAAjJ70xePbuIuhsy": {
+      "name": "2026-11-21-apricot-yogurt-bites-19s.mp4",
+      "yt_id": "0pSAeCC2Ke4",
+      "yt_url": "https://youtu.be/0pSAeCC2Ke4",
+      "title": "The 3-ingredient snack that tastes like magic #Shorts",
+      "topic": "No-bake apricot yogurt bites",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#foodhacks",
+        "#easyrecipe"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-22T11:59:50.865904+00:00"
     }
   },
   "history": [
@@ -967,6 +982,14 @@
       "topic": "Papaya yogurt mousse",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-21T23:13:47.529621+00:00"
+    },
+    {
+      "drive_id": "1l6nKjPrIItirHAqFAAjJ70xePbuIuhsy",
+      "yt_id": "0pSAeCC2Ke4",
+      "title": "The 3-ingredient snack that tastes like magic #Shorts",
+      "topic": "No-bake apricot yogurt bites",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-22T11:59:50.865904+00:00"
     }
   ]
 }
