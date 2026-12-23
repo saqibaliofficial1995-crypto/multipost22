@@ -659,6 +659,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-22T21:39:39.711370+00:00"
+    },
+    "1oKFgcA00IfEorMjIfQfsEfkNv8nv5Wh_": {
+      "name": "2026-11-21-carrot-cake-yogurt-cups-19s.mp4",
+      "yt_id": "vRNRSR3IxdE",
+      "yt_url": "https://youtu.be/vRNRSR3IxdE",
+      "title": "You won't believe this 3-ingredient dessert! #Shorts",
+      "topic": "No-bake dessert",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#foodie",
+        "#healthyrecipes"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-23T11:46:18.111667+00:00"
     }
   },
   "history": [
@@ -1013,6 +1028,14 @@
       "topic": "yogurt dessert recipe",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-22T21:39:39.711370+00:00"
+    },
+    {
+      "drive_id": "1oKFgcA00IfEorMjIfQfsEfkNv8nv5Wh_",
+      "yt_id": "vRNRSR3IxdE",
+      "title": "You won't believe this 3-ingredient dessert! #Shorts",
+      "topic": "No-bake dessert",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-23T11:46:18.111667+00:00"
     }
   ]
 }
