@@ -734,6 +734,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-25T11:45:27.275557+00:00"
+    },
+    "1ZFQV9vVVzTJ6mAshAgpN7dABaf3OCeL_": {
+      "name": "2026-11-21-guava-yogurt-parfait-19s.mp4",
+      "yt_id": "z-_g70kjsQs",
+      "yt_url": "https://youtu.be/z-_g70kjsQs",
+      "title": "The prettiest pink parfait you've ever seen #Shorts",
+      "topic": "Guava yogurt parfait",
+      "tags_count": 13,
+      "hashtags": [
+        "#shorts",
+        "#food",
+        "#recipe"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-25T21:30:04.962630+00:00"
     }
   },
   "history": [
@@ -1128,6 +1143,14 @@
       "topic": "Yogurt dessert recipe",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-25T11:45:27.275557+00:00"
+    },
+    {
+      "drive_id": "1ZFQV9vVVzTJ6mAshAgpN7dABaf3OCeL_",
+      "yt_id": "z-_g70kjsQs",
+      "title": "The prettiest pink parfait you've ever seen #Shorts",
+      "topic": "Guava yogurt parfait",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-25T21:30:04.962630+00:00"
     }
   ]
 }
