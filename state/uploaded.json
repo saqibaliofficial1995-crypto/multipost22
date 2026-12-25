@@ -719,6 +719,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-24T21:25:21.829893+00:00"
+    },
+    "1oze_Ut-bLCeq4Zk0PYUp8c2EStK8YlsV": {
+      "name": "2026-11-21-pecan-honey-yogurt-cups-18s.mp4",
+      "yt_id": "01sa_5mAowU",
+      "yt_url": "https://youtu.be/01sa_5mAowU",
+      "title": "The easiest 3-ingredient dessert you need to try #Shorts",
+      "topic": "Yogurt dessert recipe",
+      "tags_count": 13,
+      "hashtags": [
+        "#shorts",
+        "#foodie",
+        "#easyrecipe"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-25T11:45:27.275557+00:00"
     }
   },
   "history": [
@@ -1105,6 +1120,14 @@
       "topic": "Saffron yogurt mousse",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-24T21:25:21.829893+00:00"
+    },
+    {
+      "drive_id": "1oze_Ut-bLCeq4Zk0PYUp8c2EStK8YlsV",
+      "yt_id": "01sa_5mAowU",
+      "title": "The easiest 3-ingredient dessert you need to try #Shorts",
+      "topic": "Yogurt dessert recipe",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-25T11:45:27.275557+00:00"
     }
   ]
 }
