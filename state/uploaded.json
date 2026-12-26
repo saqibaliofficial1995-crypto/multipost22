@@ -749,6 +749,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-25T21:30:04.962630+00:00"
+    },
+    "1Yj2Wa3ayd6D1PVuCi31knlNlT5UMKknl": {
+      "name": "2026-11-22-plum-yogurt-bites-18s.mp4",
+      "yt_id": "qnMSrDtaz4s",
+      "yt_url": "https://youtu.be/qnMSrDtaz4s",
+      "title": "The secret to the perfect purple bite #Shorts",
+      "topic": "Frozen plum yogurt",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#foodhacks",
+        "#easyrecipes"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-26T11:14:38.162131+00:00"
     }
   },
   "history": [
@@ -1151,6 +1166,14 @@
       "topic": "Guava yogurt parfait",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-25T21:30:04.962630+00:00"
+    },
+    {
+      "drive_id": "1Yj2Wa3ayd6D1PVuCi31knlNlT5UMKknl",
+      "yt_id": "qnMSrDtaz4s",
+      "title": "The secret to the perfect purple bite #Shorts",
+      "topic": "Frozen plum yogurt",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-26T11:14:38.162131+00:00"
     }
   ]
 }
