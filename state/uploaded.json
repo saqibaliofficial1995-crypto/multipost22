@@ -914,6 +914,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-31T12:40:02.684436+00:00"
+    },
+    "1d3YUZksBy7bJrjSv3A4Ouw0IQQlx5cXj": {
+      "name": "2026-11-23-black-sesame-yogurt-mousse-19s.mp4",
+      "yt_id": "LRqoGKoKDJU",
+      "yt_url": "https://youtu.be/LRqoGKoKDJU",
+      "title": "You won't believe this 3-ingredient dessert! #Shorts",
+      "topic": "Dark Mousse Recipe",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#food",
+        "#recipe"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-31T22:06:02.310731+00:00"
     }
   },
   "history": [
@@ -1404,6 +1419,14 @@
       "topic": "Persimmon yogurt dessert",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-31T12:40:02.684436+00:00"
+    },
+    {
+      "drive_id": "1d3YUZksBy7bJrjSv3A4Ouw0IQQlx5cXj",
+      "yt_id": "LRqoGKoKDJU",
+      "title": "You won't believe this 3-ingredient dessert! #Shorts",
+      "topic": "Dark Mousse Recipe",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-31T22:06:02.310731+00:00"
     }
   ]
 }
