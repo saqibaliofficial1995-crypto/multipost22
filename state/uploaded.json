@@ -944,6 +944,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2027-01-01T13:06:32.237935+00:00"
+    },
+    "1VA9yIxGZvwArtOQyYjsgg9w7_IsArJVa": {
+      "name": "2026-11-23-macadamia-yogurt-bark-19s.mp4",
+      "yt_id": "ezU0HaV3mnU",
+      "yt_url": "https://youtu.be/ezU0HaV3mnU",
+      "title": "The 3-ingredient bark that tastes like magic #Shorts",
+      "topic": "Yogurt bark recipe",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#yogurtbark",
+        "#easyrecipe"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2027-01-01T22:25:53.336571+00:00"
     }
   },
   "history": [
@@ -1450,6 +1465,14 @@
       "topic": "Starfruit yogurt bites",
       "drive_removal": "unlinked",
       "timestamp": "2027-01-01T13:06:32.237935+00:00"
+    },
+    {
+      "drive_id": "1VA9yIxGZvwArtOQyYjsgg9w7_IsArJVa",
+      "yt_id": "ezU0HaV3mnU",
+      "title": "The 3-ingredient bark that tastes like magic #Shorts",
+      "topic": "Yogurt bark recipe",
+      "drive_removal": "unlinked",
+      "timestamp": "2027-01-01T22:25:53.336571+00:00"
     }
   ]
 }
