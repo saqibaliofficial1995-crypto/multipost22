@@ -959,6 +959,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2027-01-01T22:25:53.336571+00:00"
+    },
+    "1q2WmIAMFG5ANJyqb86_pk26fIsYJyuVp": {
+      "name": "2026-11-23-beetroot-yogurt-mousse-19s.mp4",
+      "yt_id": "qpt2CgBSERA",
+      "yt_url": "https://youtu.be/qpt2CgBSERA",
+      "title": "You won't believe this pink dessert hack! #Shorts",
+      "topic": "Pink beetroot mousse",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#foodhacks",
+        "#easyrecipes"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2027-01-02T11:43:22.574050+00:00"
     }
   },
   "history": [
@@ -1473,6 +1488,14 @@
       "topic": "Yogurt bark recipe",
       "drive_removal": "unlinked",
       "timestamp": "2027-01-01T22:25:53.336571+00:00"
+    },
+    {
+      "drive_id": "1q2WmIAMFG5ANJyqb86_pk26fIsYJyuVp",
+      "yt_id": "qpt2CgBSERA",
+      "title": "You won't believe this pink dessert hack! #Shorts",
+      "topic": "Pink beetroot mousse",
+      "drive_removal": "unlinked",
+      "timestamp": "2027-01-02T11:43:22.574050+00:00"
     }
   ]
 }
